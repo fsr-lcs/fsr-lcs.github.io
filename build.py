@@ -379,7 +379,6 @@ def build_profile(m, L):
                                                desc=f"{fullname(m)} — {role(m, L)}, LCS, {t['fac']}"))
 
 def build_root():
-    write("CNAME", "lcs.fsr.um5.ac.ma\n")
     write("index.html", """<!doctype html><html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Laboratoire Conception & Systèmes — LCS · FSR</title>
