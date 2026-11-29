@@ -1,0 +1,51 @@
+{
+ "axes": [
+  {"id":"embedded","icon":"chip",
+   "fr":{"t":"Systèmes embarqués, Edge AI & FPGA","d":"Conception d'architectures matérielles et logicielles embarquées, implémentation FPGA, inférence d'IA en périphérie (Edge AI), IoT et systèmes autonomes à faible consommation."},
+   "en":{"t":"Embedded Systems, Edge AI & FPGA","d":"Design of embedded hardware/software architectures, FPGA implementation, edge AI inference, IoT and low-power autonomous systems."}},
+  {"id":"vision","icon":"eye",
+   "fr":{"t":"Vision par ordinateur, robotique & agriculture intelligente","d":"Détection et suivi d'objets, navigation et localisation de robots, asservissement visuel, drones et robots agricoles, imagerie pour l'agriculture de précision."},
+   "en":{"t":"Computer Vision, Robotics & Smart Agriculture","d":"Object detection and tracking, robot navigation and localization, visual servoing, agricultural drones and robots, imaging for precision agriculture."}},
+  {"id":"ai","icon":"brain",
+   "fr":{"t":"Intelligence artificielle & science des données","d":"Apprentissage automatique et profond, analyse de sentiments et d'émotions, IA pour l'éducation inclusive, entrepôts et lacs de données, aide à la décision."},
+   "en":{"t":"Artificial Intelligence & Data Science","d":"Machine and deep learning, sentiment and emotion analysis, AI for inclusive education, data warehouses and lakehouses, decision support."}},
+  {"id":"optim","icon":"graph",
+   "fr":{"t":"Optimisation & métaheuristiques","d":"Optimisation combinatoire, métaheuristiques et algorithmes évolutionnaires, problèmes de tournées et d'ordonnancement, réseaux de capteurs, micro-réseaux énergétiques."},
+   "en":{"t":"Optimization & Metaheuristics","d":"Combinatorial optimization, metaheuristics and evolutionary algorithms, routing and scheduling problems, sensor networks, energy microgrids."}},
+  {"id":"security","icon":"lock",
+   "fr":{"t":"Sécurité, systèmes distribués & blockchain","d":"Sécurité des données et du cloud, contrôle d'accès, apprentissage fédéré, blockchain et audit de contrats intelligents assisté par IA."},
+   "en":{"t":"Security, Distributed Systems & Blockchain","d":"Data and cloud security, access control, federated learning, blockchain and AI-assisted smart-contract auditing."}},
+  {"id":"micro","icon":"atom",
+   "fr":{"t":"Microélectronique, matériaux & physique de l'environnement","d":"Capteurs microélectroniques, matériaux semi-conducteurs et couches minces, physique de l'ionosphère et de l'atmosphère."},
+   "en":{"t":"Microelectronics, Materials & Environmental Physics","d":"Microelectronic sensors, semiconductor materials and thin films, ionospheric and atmospheric physics."}}
+ ],
+ "alumni": [
+  ["LIMOURI Mohamed","PES, Faculté des Sciences de Rabat"],["ETTOUHAMI Aziz","PES, Faculté des Sciences de Rabat"],
+  ["JEDRA Mohamed","PES, Faculté des Sciences de Rabat"],["ZAHID Noureddine","PES, Faculté des Sciences de Rabat"],
+  ["EL BELKACEMI Mourad","PES, Faculté des Sciences de Rabat"],["EL IMRANI Hakim","PES, Faculté des Sciences de Rabat"],
+  ["LAANAB Larbi","PES, Faculté des Sciences de Rabat"],["KEROUAD Mohamed","PES, Faculté des Sciences de Meknès"],
+  ["EL ATRI Ahmed","PES, Faculté des Sciences de Meknès"],["BOUROUMI Abdelaziz","PES, Faculté des Sciences Ben M'Sik, Casablanca"],
+  ["ESSAQOTE Hafida","ENS Takaddoum, Rabat"],["HIMMI Majid","PES, Faculté des Sciences de Rabat"],
+  ["EL OUARDIGHI Abdeljalil","Faculté de Droit, Settat"],["ABOUELALA Othmane","Université Hassan 1er, Settat"],
+  ["EL KHATTABI Noussaima","Faculté des Sciences de Rabat"],["EL FERGOUGUI Abdesslam","Faculté des Sciences de Meknès"],
+  ["DOUDA Sofia","FST Settat"],["DRISSI LAHSINI Hilal","PES, FST Tanger"],["EL KHARRAZ A.","ENCG Tanger"],
+  ["AMALI Said","Meknès"],["EL AMRANI Fatima-Zahra","Safi"],["EL KADI Abderrahim","EST Meknès"],
+  ["LECHHAB Abdesslam","EST Meknès"],["LAMGHARI","Faculté des Sciences d'Errachidia"],
+  ["ALAMI CHENTOUFI Jihane","Post-doctorat, INP Grenoble"],
+  ["YASSINE Mohamed","REDAL, Rabat"],["MANDOULI Mohamed","Forces Armées Royales, Rabat"],["JAMALI Hamid","Secteur biomédical, Rabat"],
+  ["NAIT LAHCEN Mohamed","Ministère du Tourisme, Rabat"],["EL BAKKALI KACIMI Aziza","Parlementaire"],["CHAARANI Karima","Ministère de l'Emploi, Rabat"],
+  ["EL JIHAD Abdelhamid","Institut d'Arabisation, Rabat"],["BELBIJOU Hassane","Université Mohammed V, Rabat"],
+  ["BENSAID Ihsane","Institut Scientifique, Rabat"],["KABBAJ Salma","Alcatel, Rabat"],["KETTANI Assiya",""],
+  ["ZINE EL ABIDINE Hassan","STMicroelectronics, Casablanca"]
+ ],
+ "projects": [
+  {"y":"2008-2010","fr":"Résolution du problème d'affectation de fréquences par des méthodes de Soft Computing","en":"Solving the frequency assignment problem with soft-computing methods","p":"Direction de la Technologie (MENESFCRS)"},
+  {"y":"2006-2008","fr":"Système d'authentification biométrique","en":"Biometric authentication system","p":"Maroc Telecom"},
+  {"y":"2004-2007","fr":"Optimisation de la conduite de stations d'approvisionnement en eau potable","en":"Optimal operation of drinking-water supply stations","p":"CNRST — PROTARS III"},
+  {"y":"2004-2006","fr":"Système de sécurité informatique","en":"Computer security system","p":"CNRST — PROTARS III"},
+  {"y":"2000-2002","fr":"Système automatique de reconnaissance des variétés de semences et de leurs maladies","en":"Automatic recognition of seed varieties and their diseases","p":"CNRST — PROTARS I"},
+  {"y":"2000-2002","fr":"Dispositif de cryptage des communications RNIS","en":"ISDN communication encryption device","p":"Université Hassan 1er, Maroc Telecom"},
+  {"y":"1998-2002","fr":"Contrôle et supervision des bioprocédés de traitement des eaux usées","en":"Control and supervision of wastewater bioprocesses","p":"LAAS-CNRS Toulouse (Action Intégrée)"},
+  {"y":"1989-1993","fr":"Conception et réalisation de capteurs microélectroniques","en":"Design and fabrication of microelectronic sensors","p":"LAAS-CNRS Toulouse (Action Intégrée)"}
+ ]
+}

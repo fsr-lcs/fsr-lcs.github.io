@@ -1,0 +1,20 @@
+[
+ {"slug": "aziz-ettouhami", "first": "Aziz", "last": "ETTOUHAMI", "email": null, "director": true, "role": {"fr": "Professeur de l'Enseignement Supérieur — Directeur du laboratoire", "en": "Full Professor — Director of the Laboratory"}, "axes": ["ai", "optim", "micro"], "openalex": ["A5041384994", "A5072236463", "A5138135032"], "scholar": null},
+ {"slug": "issam-elafi", "first": "Issam", "last": "ELAFI", "email": "i.elafi@um5r.ac.ma", "axes": ["embedded", "vision"], "openalex": ["A5028093192"], "scholar": null},
+ {"slug": "larbi-laanab", "first": "Larbi", "last": "LAANAB", "email": "l.laanab@um5r.ac.ma", "role": {"fr": "Professeur de l'Enseignement Supérieur", "en": "Full Professor"}, "axes": ["micro"], "openalex": ["A5110850014"], "scholar": null},
+ {"slug": "anouar-riadsolh", "first": "Anouar", "last": "RIADSOLH", "email": "a.riadsolh@um5r.ac.ma", "axes": ["ai"], "openalex": ["A5007326459"], "scholar": null},
+ {"slug": "aziz-amari", "first": "Aziz", "last": "AMARI", "email": "a.amari@um5r.ac.ma", "axes": ["vision", "ai"], "openalex": ["A5118582002"], "scholar": null},
+ {"slug": "hassane-roukhe", "first": "Hassane", "last": "ROUKHE", "email": "hassane.roukhe@fsr.um5.ac.ma", "axes": ["embedded", "vision"], "openalex": ["A5066754381", "A5117700190"], "scholar": null},
+ {"slug": "belaid-ahiod", "first": "Belaïd", "last": "AHIOD", "email": "b.ahiod@um5r.ac.ma", "axes": ["optim"], "openalex": ["A5081271044", "A5123276646"], "scholar": null},
+ {"slug": "ismail-el-hajjouji", "first": "Ismail", "last": "EL HAJJOUJI", "email": "i.elhajjouji@um5r.ac.ma", "axes": ["embedded"], "openalex": ["A5076491284"], "scholar": null},
+ {"slug": "mustapha-el-alaoui", "first": "Mustapha", "last": "EL ALAOUI", "email": "m.elalaoui@um5r.ac.ma", "axes": ["embedded", "micro"], "openalex": ["A5086804490"], "scholar": null},
+ {"slug": "hajar-saikouk", "first": "Hajar", "last": "SAIKOUK", "email": "hajar.saikouk@fsr.um5.ac.ma", "axes": ["embedded", "ai"], "openalex": ["A5055794234"], "scholar": null},
+ {"slug": "yahya-benkaouz", "first": "Yahya", "last": "BENKAOUZ", "email": "y.benkaouz@um5r.ac.ma", "axes": ["security"], "openalex": ["A5088370359"], "scholar": null},
+ {"slug": "lhoussaine-masmoudi", "first": "Lhoussaine", "last": "MASMOUDI", "email": "l.masmoudi@um5r.ac.ma", "axes": ["vision"], "openalex": ["A5015608898"], "scholar": null},
+ {"slug": "aziza-bounhir", "first": "Aziza", "last": "BOUNHIR", "email": "a.bounhir@um5r.ac.ma", "axes": ["micro"], "openalex": ["A5040208294"], "scholar": null},
+ {"slug": "noussaima-el-khattabi", "first": "Noussaima", "last": "EL KHATTABI", "email": "e.noussaima@um5r.ac.ma", "axes": ["ai", "optim"], "openalex": ["A5111127538"], "scholar": null},
+ {"slug": "bouazza-elbenani", "first": "Bouazza", "last": "ELBENANI", "email": "elbenani@hotmail.com", "axes": ["optim"], "openalex": ["A5044261019"], "scholar": null},
+ {"slug": "younes-raoui", "first": "Younès", "last": "RAOUI", "email": "y.raoui@um5r.ac.ma", "webmaster": true, "axes": ["vision"], "openalex": ["A5059199765"], "scholar": null},
+ {"slug": "mohamed-amine-el-majdouli", "first": "Mohamed Amine", "last": "EL MAJDOULI", "email": "mohamed-amine.elmajdouli@fsr.um5.ac.ma", "axes": ["optim"], "openalex": ["A5057523983"], "scholar": null},
+ {"slug": "mourad-elbelkacemi", "first": "Mourad", "last": "EL BELKACEMI", "email": "mourad.elbelkacemi@um5.ac.ma", "role": {"fr": "Professeur de l'Enseignement Supérieur", "en": "Full Professor"}, "axes": ["ai", "embedded"], "openalex": ["A5064361058", "A5019504496"], "scholar": null}
+]

@@ -1,0 +1,428 @@
+[
+ {
+  "last": "AASSOUSS",
+  "first": "Wijdane",
+  "supervisor": {
+   "slug": "yahya-benkaouz"
+  },
+  "cosupervisor": null,
+  "title": "Governance and Traceability of Agentic AI Decisions in Critical Systems",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "AIT OUARKHANE",
+  "first": "Aimad",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "Greenhouse 5.0 : Serre cognitive autonome basée sur l’IA embarquée pour la prédiction microclimatique et l’optimisation des ressources en eau et en énergie",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "BOUHAMOU",
+  "first": "Ibrahim",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "hajar-saikouk"
+  },
+  "title": "Système Embarqué Intelligent basé sur l'IA pour la Génération et le Contrôle des Ultrasons Focalisés pour la Stimulation Cardiaque Non Invasive",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "BOUZID",
+  "first": "Anas",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "Optimisation Prédictive et Résiliente des Flux de Transport Multimodaux Interurbains par Graph Neural Networks et Méta-heuristiques Évolutionnaires en Situation de Congestion Extrême",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "CHATRI",
+  "first": "Chaimae",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "IndustryEdge Sentinel : Conception d’architectures reconfigurables et écoénergétiques pour l’inférence Edge AI dans les systèmes autonomes d’inspection et de maintenance industrielle",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "DERKAOUI",
+  "first": "Yassine",
+  "supervisor": {
+   "slug": "issam-elafi"
+  },
+  "cosupervisor": {
+   "slug": "ismail-el-hajjouji"
+  },
+  "title": "Poursuite d'objets mobiles non-reconnus préalablement dans une scène vidéo",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "EJRHILI",
+  "first": "Hiba",
+  "supervisor": {
+   "slug": "issam-elafi"
+  },
+  "cosupervisor": {
+   "slug": "ismail-el-hajjouji"
+  },
+  "title": "Suivi d’objets mobiles dans une scène vidéo avec une approche multimodale",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "EL ABBADI",
+  "first": "Malak",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "MedEdge Guardian : Conception d’architectures adaptatives et écoénergétiques pour l’inférence Edge AI dans les dispositifs médicaux autonomes de surveillance personnalisée",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "EL AZRY",
+  "first": "Aya",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "hajar-saikouk"
+  },
+  "title": "Contrôle aérien intelligent de parc éolien : IA embarquée pour la protection de la biodiversité",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "EL HAYANI",
+  "first": "Oumaima",
+  "supervisor": {
+   "slug": "aziz-amari"
+  },
+  "cosupervisor": null,
+  "title": "Agriculture de précision durable : IA, Big Data et optimisation combinatoire pour la gestion des ressources agricoles sous incertitude climatique",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "EL MARAGHI",
+  "first": "Yousra",
+  "supervisor": {
+   "slug": "younes-raoui"
+  },
+  "cosupervisor": null,
+  "title": "Navigation sémantique spatiale des robots intelligents",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "EL QUESRAOUI",
+  "first": "Soufiane",
+  "supervisor": {
+   "slug": "anouar-riadsolh"
+  },
+  "cosupervisor": {
+   "name": "Imane LASRI"
+  },
+  "title": "Optimisation des performances dans les Data Lakehouse hybrides",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "EL-OUIDANI",
+  "first": "Souhail",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "hajar-saikouk"
+  },
+  "title": "Système Embarqué Intelligent basé sur l'IA pour la Génération et le Contrôle des Ultrasons Focalisés pour la Stimulation Cardiaque Non Invasive",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "FADEL",
+  "first": "Oumaima",
+  "supervisor": {
+   "slug": "anouar-riadsolh"
+  },
+  "cosupervisor": {
+   "name": "Imane LASRI"
+  },
+  "title": "Système intelligent pour l’optimisation du transport collectif dans la métropole Rabat-Salé-Témara",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "FATHI",
+  "first": "Meryem",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "Optimisation de modèles de suivi multi-objets (Multi-Object Tracking) à haute occlusion pour l'analyse des performances et de la tactique sportive",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "HAJJAJ",
+  "first": "Fatima Zahrae",
+  "supervisor": {
+   "slug": "issam-elafi"
+  },
+  "cosupervisor": {
+   "slug": "ismail-el-hajjouji"
+  },
+  "title": "Suivi d’objets mobiles dans une scène vidéo avec une approche multimodale",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "KHALLOUKI",
+  "first": "Kaoutar",
+  "supervisor": {
+   "slug": "anouar-riadsolh"
+  },
+  "cosupervisor": {
+   "name": "Imane LASRI"
+  },
+  "title": "Analyse des émotions et de l’engagement des apprenants et l’impact des modèles d’IA sur l’inclusion",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "KHNIFIRA",
+  "first": "Houssam",
+  "supervisor": {
+   "slug": "yahya-benkaouz"
+  },
+  "cosupervisor": null,
+  "title": "AI-Driven Smart Contract Auditing and Vulnerability Detection",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "LAASIRI",
+  "first": "Chaimae",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "Système embarqué Aérien basé sur l'IA pour la Détection et la Gestion du Stress Hydrique en Agriculture de Précision",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "LAKNAOUI",
+  "first": "Aya",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "BatteryAI-Twin : Intelligence artificielle hybride, jumeau numérique et technologies de diagnostic avancé pour des batteries Li-ion sûres et durables dans les véhicules électriques et les systèmes mobiles",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "LEBIED",
+  "first": "Samia",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "BatteryAI-Twin : Intelligence artificielle hybride, jumeau numérique et technologies de diagnostic avancé pour des batteries Li-ion sûres et durables dans les véhicules électriques et les systèmes mobiles",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "MARCHICH",
+  "first": "Hourya",
+  "supervisor": {
+   "slug": "younes-raoui"
+  },
+  "cosupervisor": null,
+  "title": "Asservissement visuel orienté vers un objectif. Application au suivi sur plusieurs dates de cultures pérennes à l'aide d'un robot intelligent de scouting équipé d'un bras intégré",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "OULLEMINE",
+  "first": "Farah",
+  "supervisor": {
+   "slug": "aziz-amari"
+  },
+  "cosupervisor": {
+   "slug": "hajar-saikouk"
+  },
+  "title": "DIgital Twin assité par IA pour une navigation sûre et adaptative des personnes Aveugles et Handicapés",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "RAMI",
+  "first": "Karim",
+  "supervisor": {
+   "slug": "bouazza-elbenani"
+  },
+  "cosupervisor": {
+   "slug": "belaid-ahiod"
+  },
+  "title": "Optimisation énergétique intelligente des micro-réseaux (microgrids) par IA et métaheuristiques sous incertitude de production et de demande",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "ROUTABI",
+  "first": "Kholoud",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "IndustryEdge Sentinel : Conception d’architectures reconfigurables et écoénergétiques pour l’inférence Edge AI dans les systèmes autonomes d’inspection et de maintenance industrielle",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "SALHI",
+  "first": "Ahmed",
+  "supervisor": {
+   "slug": "anouar-riadsolh"
+  },
+  "cosupervisor": {
+   "name": "Imane LASRI"
+  },
+  "title": "Optimisation des performances dans les Data Lakehouse hybrides",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "SIPOU",
+  "first": "Sohaila",
+  "supervisor": {
+   "slug": "yahya-benkaouz"
+  },
+  "cosupervisor": null,
+  "title": "AI-Driven Smart Contract Auditing and Vulnerability Detection",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "SKOUM",
+  "first": "Naima",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "AgriSwarm-Vision : Coopération intelligente entre drones et robots agricoles autonomes pour le diagnostic précoce et l’intervention ultra-ciblée sur les cultures",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "YASSIF",
+  "first": "Salwa",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "AgriSwarm-Vision : Coopération intelligente entre drones et robots agricoles autonomes pour le diagnostic précoce et l’intervention ultra-ciblée sur les cultures",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "ZIAT",
+  "first": "Safae",
+  "supervisor": {
+   "slug": "hassane-roukhe"
+  },
+  "cosupervisor": {
+   "slug": "mustapha-el-alaoui"
+  },
+  "title": "BatteryAI-Twin : Intelligence artificielle hybride, jumeau numérique et technologies de diagnostic avancé pour des batteries Li-ion sûres et durables dans les véhicules électriques et les systèmes mobiles",
+  "start": "2026-2027",
+  "regime": "TN"
+ },
+ {
+  "last": "EL MECHRAFI",
+  "first": "Manale",
+  "supervisor": {
+   "slug": "anouar-riadsolh"
+  },
+  "cosupervisor": {
+   "name": "Imane LASRI"
+  },
+  "title": "IA et gamification inclusive",
+  "start": "2026-2027",
+  "regime": "TAM"
+ },
+ {
+  "last": "HAJJANI",
+  "first": "Asma",
+  "supervisor": {
+   "slug": "anouar-riadsolh"
+  },
+  "cosupervisor": {
+   "name": "Imane LASRI"
+  },
+  "title": "IA et gamification inclusive",
+  "start": "2026-2027",
+  "regime": "TAM"
+ },
+ {
+  "last": "KHADROUF",
+  "first": "Ahlam",
+  "supervisor": {
+   "slug": "yahya-benkaouz"
+  },
+  "cosupervisor": null,
+  "title": "Blockchain-Enabled Federated Learning",
+  "start": "2026-2027",
+  "regime": "TAM"
+ },
+ {
+  "last": "LEMZAOUAK",
+  "first": "Saad",
+  "supervisor": {
+   "slug": "yahya-benkaouz"
+  },
+  "cosupervisor": null,
+  "title": "Blockchain-Enabled Federated Learning",
+  "start": "2026-2027",
+  "regime": "TAM"
+ }
+]
